@@ -46,6 +46,7 @@ def load_input(day, test_mode=False, sections=False):
         return input_var
     
 def line_to_arr(line, delimiter=",", convert_to_num=False):
+
     """Convert a string line containing multiple pieces of information into an 
     array of values.
 
@@ -70,3 +71,7 @@ def line_to_arr(line, delimiter=",", convert_to_num=False):
         values = [int(x) for x in values]
 
     return values
+
+def pp_grid(grid):
+    for row in grid:
+        print("".join([str(x) for x in row]))
